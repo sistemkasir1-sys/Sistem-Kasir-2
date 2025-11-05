@@ -1,0 +1,7 @@
+{
+  "name": "Copy of KopiLoka POS - Cafe Point of Sale",
+  "description": "A professional, real-time Point of Sale (POS) application for cafes, built with Firebase. It features role-based access for admins and cashiers, automatic Cost of Goods Sold (HPP) calculation, a real-time analytics dashboard, and QRIS payment verification via Telegram Bot integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
